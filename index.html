@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitScope — GitHub Profile Finder</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header class="header">
+      <a href="#" class="logo">
+        <i data-lucide="github"></i>
+        <span>GitScope</span>
+      </a>
+      <p>Discover developers. Explore their work.</p>
+    </header>
+
+    <section class="search-section">
+      <form class="search-box" id="searchForm">
+        <i data-lucide="search"></i>
+
+        <input
+          type="text"
+          id="usernameInput"
+          placeholder="Search GitHub username..."
+          autocomplete="off"
+        >
+
+        <button type="submit" id="searchButton">
+          Search
+          <i data-lucide="arrow-up-right"></i>
+        </button>
+      </form>
+
+      <p class="search-hint">
+        <i data-lucide="info"></i>
+        Enter a GitHub username to explore their profile
+      </p>
+    </section>
+
+    <section id="result" aria-live="polite"></section>
+
+    <footer>
+      <span>Built for developers</span>
+      <span class="footer-dot"></span>
+      <a href="https://github.com" target="_blank">Powered by GitHub API</a>
+    </footer>
+
+  </main>
+
+</body>
+</html>
